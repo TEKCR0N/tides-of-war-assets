@@ -123,11 +123,11 @@
 
     #hud-top-left {
       position: absolute;
-      top: max(12px, env(safe-area-inset-top));
-      left: max(14px, env(safe-area-inset-left));
+      top: max(10px, env(safe-area-inset-top));
+      left: max(12px, env(safe-area-inset-left));
       display: flex;
       flex-direction: column;
-      gap: 8px;
+      gap: 6px;
       z-index: 20;
       pointer-events: none;
     }
@@ -135,13 +135,13 @@
     .coc-banner-pill {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
+      gap: 6px;
       background: linear-gradient(180deg, #3b6ec2 0%, #1e4282 100%);
       border: 2.5px solid #101d36;
       border-radius: 12px;
-      padding: 4px 12px;
+      padding: 3px 10px;
       font-family: 'Lilita One', sans-serif;
-      font-size: 14px;
+      font-size: 13px;
       color: #fff;
       text-shadow: 0 2px 0 #000;
       box-shadow: inset 0 2px 0 rgba(255,255,255,0.35), 0 4px 10px rgba(0,0,0,0.55);
@@ -150,8 +150,8 @@
 
     .res-pills-row {
       display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
+      flex-wrap: nowrap;
+      gap: 6px;
       pointer-events: auto;
     }
 
@@ -159,13 +159,13 @@
       position: relative;
       display: flex;
       align-items: center;
-      gap: 8px;
-      min-width: 128px;
-      height: 34px;
-      padding: 0 12px 0 8px;
+      gap: 6px;
+      min-width: 96px;
+      height: 30px;
+      padding: 0 10px 0 7px;
       background: rgba(20, 16, 12, 0.88);
-      border: 2.5px solid #120e0a;
-      border-radius: 17px;
+      border: 2px solid #120e0a;
+      border-radius: 15px;
       box-shadow: inset 0 2px 4px rgba(0,0,0,0.8), 0 4px 10px rgba(0,0,0,0.5);
       overflow: hidden;
     }
@@ -183,7 +183,7 @@
     .res-pill-icon {
       position: relative;
       z-index: 2;
-      font-size: 17px;
+      font-size: 15px;
       filter: drop-shadow(0 2px 1px #000);
     }
 
@@ -191,7 +191,7 @@
       position: relative;
       z-index: 2;
       font-family: 'Lilita One', sans-serif;
-      font-size: 15px;
+      font-size: 14px;
       letter-spacing: 0.5px;
       text-shadow: 0 2px 0 #000, -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000;
     }
@@ -205,35 +205,48 @@
 
     #hud-top-right {
       position: absolute;
-      top: max(12px, env(safe-area-inset-top));
-      right: max(14px, env(safe-area-inset-right));
+      top: max(10px, env(safe-area-inset-top));
+      right: max(12px, env(safe-area-inset-right));
       display: flex;
       flex-direction: column;
       align-items: flex-end;
-      gap: 8px;
+      gap: 6px;
       z-index: 20;
+      pointer-events: none;
     }
 
     .top-actions-bar {
       display: flex;
       align-items: center;
-      gap: 6px;
-      background: rgba(24, 19, 14, 0.85);
+      flex-wrap: nowrap;
+      gap: 4px;
+      background: rgba(24, 19, 14, 0.88);
       border: 2px solid #594633;
       border-radius: 12px;
-      padding: 4px 8px;
+      padding: 3px 6px;
       box-shadow: 0 4px 12px rgba(0,0,0,0.55);
+      pointer-events: auto;
+      max-width: 64vw;
+      overflow-x: auto;
+    }
+
+    .top-actions-bar .wc-btn {
+      padding: 3px 7px !important;
+      font-size: 10.5px !important;
+      white-space: nowrap;
+      border-radius: 9px;
     }
 
     #minimap-container {
-      width: 184px;
-      height: 184px;
+      width: 164px;
+      height: 164px;
       border: 3px solid #231a12;
       border-radius: 16px;
       background: #0c120a;
       box-shadow: inset 0 0 8px #000, 0 6px 16px rgba(0,0,0,0.65);
       overflow: hidden;
       position: relative;
+      pointer-events: auto;
     }
 
     #minimap {
@@ -245,24 +258,26 @@
 
     #hud-bottom-dock {
       position: absolute;
-      bottom: max(12px, env(safe-area-inset-bottom));
+      bottom: max(10px, env(safe-area-inset-bottom));
       left: 50%;
       transform: translateX(-50%);
       display: flex;
+      flex-direction: row;
       align-items: flex-end;
+      justify-content: center;
       gap: 10px;
-      max-width: calc(100vw - 24px);
+      max-width: calc(100vw - 20px);
       z-index: 20;
       pointer-events: none;
     }
 
     #selection-panel {
-      width: 262px;
-      min-width: 244px;
+      width: 248px;
+      min-width: 220px;
       background: linear-gradient(180deg, rgba(46, 37, 28, 0.94) 0%, rgba(26, 20, 15, 0.96) 100%);
       border: 3px solid #18110b;
       border-radius: 16px;
-      padding: 9px 11px;
+      padding: 8px 10px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -273,12 +288,12 @@
     .sel-header {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 8px;
     }
 
     #portrait-canvas {
-      width: 52px;
-      height: 52px;
+      width: 48px;
+      height: 48px;
       border: 2.5px solid #8c6d46;
       border-radius: 12px;
       background: radial-gradient(circle, #354a29 0%, #172112 100%);
@@ -287,13 +302,13 @@
 
     .sel-title {
       font-family: 'Lilita One', sans-serif;
-      font-size: 15px;
+      font-size: 14px;
       color: #ffd84d;
       text-shadow: 0 2px 0 #000;
     }
 
     .sel-sub {
-      font-size: 11px;
+      font-size: 10.5px;
       font-weight: 800;
       color: #d6cbb8;
       margin-top: 1px;
@@ -301,11 +316,11 @@
 
     .hp-bar-bg {
       width: 100%;
-      height: 11px;
+      height: 10px;
       background: #2b0909;
       border: 2px solid #120808;
       border-radius: 6px;
-      margin: 6px 0;
+      margin: 5px 0;
       overflow: hidden;
     }
 
@@ -317,16 +332,16 @@
     }
 
     .stats-grid {
-      font-size: 11px;
+      font-size: 10.5px;
       font-weight: 700;
       color: #e8dec8;
-      line-height: 1.35;
+      line-height: 1.3;
     }
 
     #queue-panel {
       display: none;
-      margin-top: 6px;
-      padding-top: 6px;
+      margin-top: 5px;
+      padding-top: 5px;
       border-top: 1.5px solid #594532;
     }
 
@@ -334,7 +349,7 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      font-size: 10.5px;
+      font-size: 10px;
       font-weight: 900;
       color: #80c8ff;
       margin-bottom: 3px;
@@ -342,7 +357,7 @@
 
     .queue-bar-bg {
       width: 100%;
-      height: 10px;
+      height: 9px;
       background: #0c192b;
       border: 1.5px solid #09101c;
       border-radius: 5px;
@@ -365,11 +380,11 @@
 
     .queue-slot-pill {
       flex: 1;
-      height: 18px;
+      height: 17px;
       border-radius: 5px;
       background: #1a140f;
       border: 1.5px solid #4d3c2b;
-      font-size: 9px;
+      font-size: 8.5px;
       font-weight: 900;
       color: #cbbba0;
       display: flex;
@@ -394,16 +409,18 @@
 
     #command-grid {
       display: flex;
-      flex-wrap: wrap;
+      flex-wrap: nowrap;
       align-items: center;
-      justify-content: center;
-      gap: 7px;
+      justify-content: flex-start;
+      gap: 6px;
       background: linear-gradient(180deg, rgba(44, 35, 26, 0.94) 0%, rgba(24, 18, 13, 0.96) 100%);
-      padding: 8px 10px;
+      padding: 7px 9px;
       border: 3px solid #18110b;
       border-radius: 18px;
       box-shadow: inset 0 2px 0 rgba(255,255,255,0.2), 0 8px 22px rgba(0,0,0,0.75);
       pointer-events: auto;
+      max-width: calc(100vw - 280px);
+      overflow-x: auto;
     }
 
     #command-grid:empty {
@@ -415,14 +432,15 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      width: 82px;
-      height: 78px;
+      flex: 0 0 auto;
+      width: 74px;
+      height: 72px;
       padding: 4px;
-      font-size: 10.5px;
+      font-size: 10px;
       text-align: center;
       position: relative;
       line-height: 1.1;
-      border-radius: 14px;
+      border-radius: 13px;
       overflow: hidden;
     }
 
@@ -447,7 +465,7 @@
       z-index: 2;
       width: 100%;
       background: linear-gradient(180deg, rgba(12, 9, 6, 0.1) 0%, rgba(12, 9, 6, 0.88) 42%, rgba(8, 6, 4, 0.96) 100%);
-      padding: 4px 3px 3px 3px;
+      padding: 3px 2px 2px 2px;
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -455,7 +473,7 @@
     }
 
     .cmd-overlay-label {
-      font-size: 10px;
+      font-size: 9.5px;
       font-weight: 900;
       color: #ffe066;
       text-shadow: 0 1px 2px #000, -1px -1px 0 #000, 1px 1px 0 #000;
@@ -465,31 +483,26 @@
       max-width: 100%;
     }
 
-    .cmd-hotkey {
-      position: absolute;
-      top: 3px;
-      right: 4px;
-      z-index: 3;
-      font-size: 9.5px;
-      font-weight: 900;
-      color: #fff;
-      background: rgba(15, 11, 8, 0.85);
-      border: 1.5px solid #a68454;
-      border-radius: 6px;
-      padding: 0 4px;
-    }
-
     .cmd-cost {
-      font-size: 9.5px;
+      font-size: 9px;
       font-weight: 800;
       color: #a5e8ff;
       text-shadow: 0 1px 2px #000;
       margin-top: 1px;
     }
 
+    @media (max-width: 920px) {
+      #minimap-container { width: 124px; height: 124px; }
+      #selection-panel { width: 205px; min-width: 195px; padding: 6px 8px; }
+      #portrait-canvas { width: 40px; height: 40px; }
+      .cmd-btn { width: 66px; height: 64px; }
+      #command-grid { max-width: calc(100vw - 230px); padding: 5px 7px; }
+      #ui-status { display: none; }
+    }
+
     #tooltip {
       position: absolute;
-      bottom: 104px;
+      bottom: 98px;
       left: 50%;
       transform: translateX(-50%);
       background: rgba(18, 14, 10, 0.94);
@@ -506,15 +519,15 @@
 
     #alert-banner {
       position: absolute;
-      top: 58px;
+      top: 52px;
       left: 50%;
       transform: translateX(-50%);
       background: linear-gradient(180deg, #b91c1c 0%, #7f1d1d 100%);
       border: 2.5px solid #1f0707;
       border-radius: 14px;
-      padding: 8px 20px;
+      padding: 7px 18px;
       font-family: 'Lilita One', sans-serif;
-      font-size: 15px;
+      font-size: 14px;
       color: #ffe066;
       text-shadow: 0 2px 0 #000;
       z-index: 30;
@@ -525,7 +538,7 @@
 
     #spectator-banner {
       position: absolute;
-      top: 14px;
+      top: 12px;
       left: 50%;
       transform: translateX(-50%);
       background: rgba(24, 19, 14, 0.94);
@@ -694,9 +707,9 @@
     }
 
     #net-badge {
-      font-size: 11px;
+      font-size: 10.5px;
       font-weight: 900;
-      padding: 3px 8px;
+      padding: 2px 7px;
       border-radius: 8px;
       border: 1.5px solid #48b81d;
       background: #13260c;
@@ -747,7 +760,7 @@
 
   <!-- Top-Left Clash-Style Resource Bars -->
   <div id="hud-top-left">
-    <div style="display:flex; align-items:center; gap:8px;">
+    <div style="display:flex; align-items:center; gap:6px;">
       <div class="coc-banner-pill" id="faction-banner">🛡️ TIDES OF WAR</div>
       <span id="net-badge">OFFLINE</span>
       <span id="ui-status" style="font-size:12px; font-weight:800; color:#fff; text-shadow:0 1px 2px #000;">Guest or Ranked Mode</span>
@@ -773,18 +786,18 @@
 
   <!-- Top-Right Minimap & Quick Controls -->
   <div id="hud-top-right">
-    <div class="top-actions-bar" style="flex-wrap:wrap; justify-content:flex-end;">
-      <button class="wc-btn wc-btn-danger" style="padding:4px 9px; font-size:11px; display:none;" onclick="openResignModal()" id="resign-btn">🏳️ RESIGN</button>
-      <button class="wc-btn" style="padding:4px 8px; font-size:11px;" onclick="selectAllArmy()" title="Select All Combat Troops (Hotkey: Q)">⚔️ ARMY</button>
-      <button class="wc-btn" style="padding:4px 8px; font-size:11px;" onclick="selectIdleWorker()" title="Select Next Idle Worker (Hotkey: .)">⛏️ IDLE</button>
-      <button class="wc-btn" style="padding:4px 8px; font-size:11px;" onclick="toggleTouchBoxMode()" id="box-mode-btn" title="Toggle Touch Drag Box Select vs Camera Pan">⬚ BOX</button>
-      <button class="wc-btn" style="padding:4px 8px; font-size:11px;" onclick="clearCurrentSelection()" title="Deselect All (ESC / Space)">✖</button>
-      <button class="wc-btn" style="padding:4px 8px; font-size:11px;" onclick="stepCameraZoom(-0.15)" title="Zoom Out (Mouse Wheel)">➖</button>
-      <button class="wc-btn" style="padding:4px 8px; font-size:11px;" onclick="resetCameraZoom()" id="zoom-btn" title="Reset Camera Zoom (100%)">🔍 100%</button>
-      <button class="wc-btn" style="padding:4px 8px; font-size:11px;" onclick="stepCameraZoom(0.15)" title="Zoom In (Mouse Wheel)">➕</button>
-      <button class="wc-btn" style="padding:4px 8px; font-size:11px;" onclick="toggleNativeFullscreen()" id="fs-btn" title="Toggle Fullscreen App Mode">⛶</button>
-      <button class="wc-btn" style="padding:4px 9px; font-size:11px;" onclick="toggleMusic()" id="music-btn">🎵 MUSIC</button>
-      <button class="wc-btn" style="padding:4px 9px; font-size:11px;" onclick="toggleSound()" id="sound-btn">🔊 SFX</button>
+    <div class="top-actions-bar">
+      <button class="wc-btn wc-btn-danger" style="display:none;" onclick="openResignModal()" id="resign-btn">🏳️ RESIGN</button>
+      <button class="wc-btn" onclick="selectAllArmy()" title="Select All Combat Troops (Hotkey: Q)">⚔️ ARMY</button>
+      <button class="wc-btn" onclick="selectIdleWorker()" title="Select Next Idle Worker (Hotkey: .)">⛏️ IDLE</button>
+      <button class="wc-btn" onclick="toggleTouchBoxMode()" id="box-mode-btn" title="Toggle Touch Drag Box Select vs Camera Pan">⬚ BOX</button>
+      <button class="wc-btn" onclick="clearCurrentSelection()" title="Deselect All (ESC / Space)">✖</button>
+      <button class="wc-btn" onclick="stepCameraZoom(-0.15)" title="Zoom Out (Mouse Wheel)">➖</button>
+      <button class="wc-btn" onclick="resetCameraZoom()" id="zoom-btn" title="Reset Camera Zoom (100%)">🔍 100%</button>
+      <button class="wc-btn" onclick="stepCameraZoom(0.15)" title="Zoom In (Mouse Wheel)">➕</button>
+      <button class="wc-btn" onclick="toggleNativeFullscreen()" id="fs-btn" title="Toggle Fullscreen App Mode">⛶</button>
+      <button class="wc-btn" onclick="toggleMusic()" id="music-btn">🎵 MUSIC</button>
+      <button class="wc-btn" onclick="toggleSound()" id="sound-btn">🔊 SFX</button>
     </div>
     <div id="minimap-container">
       <canvas id="minimap" width="184" height="184"></canvas>
@@ -1390,12 +1403,15 @@ const FACTION_BUILDING_SHEET_URLS = {
 const BLD_SHEET_ROWS = ['hall', 'supply', 'barracks', 'mill', 'cavalry', 'blacksmith', 'tower'];
 
 const FACTION_TROOP_SHEET_URLS = {
-  humans: `${ASSET_REPO_BASE}/humans_units.webp`,
+  humans: `${ASSET_REPO_BASE}/human_troops.webp`,
   orcs: `${ASSET_REPO_BASE}/orcs_units.webp`,
   elves: `${ASSET_REPO_BASE}/elves_units.webp`,
   dwarves: `${ASSET_REPO_BASE}/dwarves_units.webp`,
   undead: `${ASSET_REPO_BASE}/undead_units.webp`,
   taurens: `${ASSET_REPO_BASE}/taurens_units.webp`
+};
+const FACTION_TROOP_FALLBACK_URLS = {
+  humans: `${ASSET_REPO_BASE}/humans_units.webp`
 };
 const TROOP_SHEET_ROWS = ['worker', 'infantry', 'ranged', 'cavalry', 'siege'];
 
@@ -1572,15 +1588,6 @@ function extractSheetGridSprites(img, factionKey) {
     if (wholeData[i] < 250) { hasExistingAlpha = true; break; }
   }
 
-  const isBgPixel = (idx) => {
-    const i = idx * 4;
-    if (hasExistingAlpha) return wholeData[i + 3] < 35;
-    const r = wholeData[i], g = wholeData[i + 1], b = wholeData[i + 2];
-    const minC = Math.min(r, g, b);
-    const maxC = Math.max(r, g, b);
-    return minC > 224 && (maxC - minC) < 22;
-  };
-
   const rowDensity = new Float32Array(h);
   for (let py = 0; py < h; py++) {
     let solidCount = 0;
@@ -1724,26 +1731,6 @@ function extractSheetGridSprites(img, factionKey) {
             }
           }
         }
-
-        const alphaCopy = new Uint8ClampedArray(sw * sh);
-        for (let i = 0; i < sw * sh; i++) alphaCopy[i] = data[i * 4 + 3];
-        for (let py = 1; py < sh - 1; py++) {
-          for (let px = 1; px < sw - 1; px++) {
-            const idx = py * sw + px;
-            if (alphaCopy[idx] < 240) continue;
-            if (
-              alphaCopy[idx - 1] === 0 ||
-              alphaCopy[idx + 1] === 0 ||
-              alphaCopy[idx - sw] === 0 ||
-              alphaCopy[idx + sw] === 0
-            ) {
-              const lum = (data[idx * 4] + data[idx * 4 + 1] + data[idx * 4 + 2]) / 3;
-              if (lum > 180) {
-                data[idx * 4 + 3] = 0;
-              }
-            }
-          }
-        }
         cctx.putImageData(imgData, 0, 0);
       }
 
@@ -1884,6 +1871,16 @@ function loadAllGameSprites() {
     img.onload = () => {
       try { extractTroopSheetSprites(img, fKey); } catch (err) {}
     };
+    img.onerror = () => {
+      if (FACTION_TROOP_FALLBACK_URLS[fKey]) {
+        const fbImg = new Image();
+        fbImg.crossOrigin = 'anonymous';
+        fbImg.onload = () => {
+          try { extractTroopSheetSprites(fbImg, fKey); } catch (err) {}
+        };
+        fbImg.src = FACTION_TROOP_FALLBACK_URLS[fKey] + cb;
+      }
+    };
     img.src = FACTION_TROOP_SHEET_URLS[fKey] + cb;
   });
 
@@ -1951,13 +1948,43 @@ function loadAllGameSprites() {
 }
 
 // =========================================================================
-// TERRAIN & MAP CONSTANTS (120 x 120 TILES -> 3840 x 3840 px)
+// TERRAIN, TRUE 2:1 ISOMETRIC DIAMOND PROJECTION & MAP CONSTANTS
 // =========================================================================
 const TILE_SIZE = 32;
+const ISO_TILE_W = 64;
+const ISO_TILE_H = 32;
 const MAP_COLS = 120;
 const MAP_ROWS = 120;
 const WORLD_W = MAP_COLS * TILE_SIZE;
 const WORLD_H = MAP_ROWS * TILE_SIZE;
+
+// True 2:1 Isometric Projection: converts logical grid/world coords (wx, wy) <-> isometric screen-world coords (ix, iy)
+function worldToIso(wx, wy) {
+  const gx = wx / TILE_SIZE;
+  const gy = wy / TILE_SIZE;
+  return {
+    x: (gx - gy) * (ISO_TILE_W * 0.5),
+    y: (gx + gy) * (ISO_TILE_H * 0.5)
+  };
+}
+
+function isoToWorld(ix, iy) {
+  const hw = ISO_TILE_W * 0.5;
+  const hh = ISO_TILE_H * 0.5;
+  const gx = (ix / hw + iy / hh) * 0.5;
+  const gy = (iy / hh - ix / hw) * 0.5;
+  return {
+    x: gx * TILE_SIZE,
+    y: gy * TILE_SIZE
+  };
+}
+
+const ISO_BOUNDS = {
+  minX: -MAP_ROWS * (ISO_TILE_W * 0.5) - 200,
+  maxX: MAP_COLS * (ISO_TILE_W * 0.5) + 200,
+  minY: -200,
+  maxY: (MAP_COLS + MAP_ROWS) * (ISO_TILE_H * 0.5) + 250
+};
 
 const TERRAIN = {
   GRASS: 0,
@@ -2053,7 +2080,7 @@ const game = {
   floatTexts: [],
   selection: [],
   placementMode: null,
-  mouse: { x: 0, y: 0, worldX: 0, worldY: 0, down: false, startX: 0, startY: 0, drag: false },
+  mouse: { x: 0, y: 0, worldX: 0, worldY: 0, isoX: 0, isoY: 0, down: false, startX: 0, startY: 0, startIsoX: 0, startIsoY: 0, drag: false },
   touch: { active: false, panning: false, pinching: false, boxMode: false, lastX: 0, lastY: 0, startX: 0, startY: 0, moved: false, lastDist: 0, lastTapTime: 0, lastTapX: 0, lastTapY: 0 },
   keys: {},
   playerFactions: { p1: 'humans', p2: 'orcs', p3: 'elves', p4: 'undead' },
@@ -2720,7 +2747,6 @@ function connectRoomRealtime(roomCode) {
 
   netState.rtChannel = channel;
 
-  // Lightweight fallback lobby heartbeat while waiting in lobby (only when not playing)
   netState.pollTimer = setInterval(() => {
     if (game.started || !netState.roomCode || netState.mode === 'offline') return;
     callSupabaseRpc('tow_room_action', {
@@ -3740,11 +3766,13 @@ function stepSimulation(dt) {
       p.y += (dy / dist) * step;
       if (p.kind === 'siege' && game.rng() < 0.7) {
         const arcH = Math.sin(p.progress * Math.PI) * p.arcPeak;
+        const isoPt = worldToIso(p.x, p.y);
         game.particles.push({
           x: p.x + (game.rng() - 0.5) * 6,
-          y: p.y - arcH + (game.rng() - 0.5) * 6,
+          y: p.y + (game.rng() - 0.5) * 6,
+          zOffset: arcH,
           vx: (game.rng() - 0.5) * 14,
-          vy: -14 - game.rng() * 14,
+          vy: (game.rng() - 0.5) * 14,
           life: 0.32,
           color: game.rng() < 0.55 ? '#fb923c' : '#64748b'
         });
@@ -3761,7 +3789,8 @@ function stepSimulation(dt) {
   }
   for (let i = game.floatTexts.length - 1; i >= 0; i--) {
     const ft = game.floatTexts[i];
-    ft.y -= 26 * dt;
+    ft.y -= 18 * dt;
+    ft.x -= 18 * dt;
     ft.life -= dt;
     if (ft.life <= 0) game.floatTexts.splice(i, 1);
   }
@@ -3786,6 +3815,13 @@ function moveUnitWithCollision(u, dx, dy) {
   }
 }
 
+function updateUnitFacingFromDelta(u, dx, dy) {
+  const isoDx = dx - dy;
+  const isoDy = dx + dy;
+  if (Math.abs(isoDx) > 0.8) u.facing = isoDx >= 0 ? 1 : -1;
+  if (Math.abs(isoDy) > 0.8) u.facingBack = isoDy < 0;
+}
+
 function stepUnitAlongPath(u, destX, destY, dt) {
   const speed = UNIT_DEFS[u.type].speed;
   if (u.path && u.path.length > 0) {
@@ -3797,8 +3833,7 @@ function stepUnitAlongPath(u, destX, destY, dt) {
       u.path.shift();
       return false;
     }
-    if (Math.abs(dx) > 1.5) u.facing = dx >= 0 ? 1 : -1;
-    if (Math.abs(dy) > 1.5) u.facingBack = dy < 0;
+    updateUnitFacingFromDelta(u, dx, dy);
     moveUnitWithCollision(u, (dx / dist) * speed * dt, (dy / dist) * speed * dt);
     return false;
   } else {
@@ -3806,16 +3841,13 @@ function stepUnitAlongPath(u, destX, destY, dt) {
     const dy = destY - u.y;
     const dist = Math.hypot(dx, dy);
     if (dist < 12) return true;
-    if (Math.abs(dx) > 1.5) u.facing = dx >= 0 ? 1 : -1;
-    if (Math.abs(dy) > 1.5) u.facingBack = dy < 0;
+    updateUnitFacingFromDelta(u, dx, dy);
     moveUnitWithCollision(u, (dx / dist) * speed * dt, (dy / dist) * speed * dt);
     return false;
   }
 }
 
 function updateUnitBehavior(u, dt) {
-  const def = UNIT_DEFS[u.type];
-
   if (u.state === 'idle') {
     if (u.type !== 'worker') {
       const enemy = findNearestEnemy(u.owner, u.x, u.y, 190);
@@ -3868,8 +3900,7 @@ function updateUnitBehavior(u, dt) {
     if (Math.hypot(bx - u.x, by - u.y) > reach) {
       stepUnitAlongPath(u, bx, by, dt);
     } else {
-      u.facing = bx >= u.x ? 1 : -1;
-      u.facingBack = by < u.y;
+      updateUnitFacingFromDelta(u, bx - u.x, by - u.y);
       if (!bld.completed) {
         bld.buildProgress = Math.min(100, bld.buildProgress + (100 / bld.buildTime) * dt);
         bld.hp = Math.min(bld.maxHp, bld.hp + (bld.maxHp * 0.8 / bld.buildTime) * dt);
@@ -3908,7 +3939,7 @@ function updateUnitBehavior(u, dt) {
         game.matchStats[u.owner].goldMined += u.cargoGold;
         if (u.owner === netState.mySlot) {
           playSfx('gold');
-          spawnFloatingText(u.x, u.y - 18, `+${u.cargoGold} 🪙`, '#ffe066');
+          spawnFloatingText(u.x, u.y - 12, `+${u.cargoGold} 🪙`, '#ffe066');
         }
         u.cargoGold = 0;
         const mine = game.goldMines.find(m => m.id === u.targetMineId && m.gold > 0);
@@ -3923,8 +3954,7 @@ function updateUnitBehavior(u, dt) {
     if (Math.hypot(mine.x - u.x, mine.y - u.y) > 54) {
       stepUnitAlongPath(u, mine.x, mine.y, dt);
     } else {
-      u.facing = mine.x >= u.x ? 1 : -1;
-      u.facingBack = mine.y < u.y;
+      updateUnitFacingFromDelta(u, mine.x - u.x, mine.y - u.y);
       u.gatherTimer += dt;
       if (u.gatherTimer >= 1.6) {
         u.gatherTimer = 0;
@@ -3950,7 +3980,7 @@ function updateUnitBehavior(u, dt) {
         game.resources[u.owner].lumber += u.cargoLumber;
         game.matchStats[u.owner].lumberChopped += u.cargoLumber;
         if (u.owner === netState.mySlot) {
-          spawnFloatingText(u.x, u.y - 18, `+${u.cargoLumber} 🌲`, '#7be843');
+          spawnFloatingText(u.x, u.y - 12, `+${u.cargoLumber} 🌲`, '#7be843');
         }
         u.cargoLumber = 0;
         if (u.targetTree && game.terrain[u.targetTree.r]?.[u.targetTree.c] === TERRAIN.FOREST) {
@@ -3980,8 +4010,7 @@ function updateUnitBehavior(u, dt) {
     if (Math.hypot(tx - u.x, ty - u.y) > 42) {
       stepUnitAlongPath(u, tx, ty, dt);
     } else {
-      u.facing = tx >= u.x ? 1 : -1;
-      u.facingBack = ty < u.y;
+      updateUnitFacingFromDelta(u, tx - u.x, ty - u.y);
       u.gatherTimer += dt;
       if (u.gatherTimer >= 1.5) {
         u.gatherTimer = 0;
@@ -4005,8 +4034,7 @@ function engageTarget(u, target, dt) {
   const bonusRadius = target.size ? (target.size * TILE_SIZE) * 0.45 : 14;
   const dist = Math.hypot(tx - u.x, ty - u.y);
 
-  u.facing = tx >= u.x ? 1 : -1;
-  u.facingBack = ty < u.y;
+  updateUnitFacingFromDelta(u, tx - u.x, ty - u.y);
   if (dist > def.range + bonusRadius) {
     u.repathTimer -= dt;
     if (u.repathTimer <= 0 || !u.path || u.path.length === 0) {
@@ -4023,7 +4051,7 @@ function engageTarget(u, target, dt) {
       if (def.range > 45) {
         if (isWorldVisible(u.x, u.y)) playSfx('arrow');
         const pKind = u.type === 'siege' ? 'siege' : 'arrow';
-        spawnProjectile(u.owner, u.x, u.y - 12, target, rawDmg, def.splash || 0, u.type === 'siege' ? '#fb923c' : '#fde047', pKind);
+        spawnProjectile(u.owner, u.x, u.y, target, rawDmg, def.splash || 0, u.type === 'siege' ? '#fb923c' : '#fde047', pKind);
       } else {
         if (isWorldVisible(u.x, u.y)) playSfx('sword');
         dealDamageToEntity(u.owner, target, rawDmg);
@@ -4051,7 +4079,7 @@ function applyProjectileImpact(p) {
     if (isWorldVisible(p.tx, p.ty)) playSfx('explosion');
     for (let k = 0; k < 10; k++) {
       game.particles.push({
-        x: p.tx, y: p.ty,
+        x: p.tx, y: p.ty, zOffset: 8,
         vx: (game.rng() - 0.5) * 140,
         vy: (game.rng() - 0.5) * 140,
         life: 0.45, color: '#f97316'
@@ -4094,9 +4122,9 @@ function dealDamageToEntity(attackerOwner, target, rawDmg) {
 
   for (let k = 0; k < 4; k++) {
     game.particles.push({
-      x: tx, y: ty - 8,
+      x: tx, y: ty, zOffset: 10,
       vx: (game.rng() - 0.5) * 70,
-      vy: -20 - game.rng() * 50,
+      vy: (game.rng() - 0.5) * 70,
       life: 0.3, color: '#ef4444'
     });
   }
@@ -4512,7 +4540,7 @@ function returnToLobby() {
 }
 
 // =========================================================================
-// CAMERA ZOOM, INPUT HANDLING (UNIFIED MIRROR CONTROLS) & COMMAND GRID
+// CAMERA ZOOM, INPUT HANDLING (ISOMETRIC PROJECTION) & COMMAND GRID
 // =========================================================================
 const canvas = document.getElementById('game-canvas');
 const ctx = canvas.getContext('2d');
@@ -4528,17 +4556,29 @@ function getEffectiveCameraZoom() {
   return Math.min(MAX_CAMERA_ZOOM, Math.max(MIN_CAMERA_ZOOM, game.camera.zoom || 1.0));
 }
 
-function getViewportWorldSize() {
-  const z = getEffectiveCameraZoom();
-  return { w: canvas.width / z, h: canvas.height / z, zoom: z };
+function clampIsoCamera(cx, cy, zoom) {
+  const z = zoom || getEffectiveCameraZoom();
+  const minX = ISO_BOUNDS.minX;
+  const maxX = Math.max(minX, ISO_BOUNDS.maxX - canvas.width / z);
+  const minY = ISO_BOUNDS.minY;
+  const maxY = Math.max(minY, ISO_BOUNDS.maxY - canvas.height / z);
+  return {
+    x: Math.min(maxX, Math.max(minX, cx)),
+    y: Math.min(maxY, Math.max(minY, cy))
+  };
 }
 
-function screenToWorld(sx, sy) {
+function screenToIso(sx, sy) {
   const z = getEffectiveCameraZoom();
   return {
     x: game.camera.x + sx / z,
     y: game.camera.y + sy / z
   };
+}
+
+function screenToWorld(sx, sy) {
+  const iso = screenToIso(sx, sy);
+  return isoToWorld(iso.x, iso.y);
 }
 
 function setCameraZoomAnchored(newZoom, anchorScreenX, anchorScreenY) {
@@ -4548,14 +4588,13 @@ function setCameraZoomAnchored(newZoom, anchorScreenX, anchorScreenY) {
 
   const ax = typeof anchorScreenX === 'number' ? anchorScreenX : canvas.width * 0.5;
   const ay = typeof anchorScreenY === 'number' ? anchorScreenY : canvas.height * 0.5;
-  const worldUnderAnchorX = game.camera.x + ax / oldZ;
-  const worldUnderAnchorY = game.camera.y + ay / oldZ;
+  const isoUnderAnchorX = game.camera.x + ax / oldZ;
+  const isoUnderAnchorY = game.camera.y + ay / oldZ;
 
   game.camera.zoom = nextZ;
-  const maxCamX = Math.max(0, WORLD_W - canvas.width / nextZ);
-  const maxCamY = Math.max(0, WORLD_H - canvas.height / nextZ);
-  game.camera.x = Math.min(maxCamX, Math.max(0, worldUnderAnchorX - ax / nextZ));
-  game.camera.y = Math.min(maxCamY, Math.max(0, worldUnderAnchorY - ay / nextZ));
+  const clamped = clampIsoCamera(isoUnderAnchorX - ax / nextZ, isoUnderAnchorY - ay / nextZ, nextZ);
+  game.camera.x = clamped.x;
+  game.camera.y = clamped.y;
 
   const zBtn = document.getElementById('zoom-btn');
   if (zBtn) zBtn.textContent = `🔍 ${Math.round(nextZ * 100)}%`;
@@ -4574,28 +4613,33 @@ function resetCameraZoom() {
 function resizeCanvas() {
   canvas.width = window.innerWidth;
   canvas.height = window.innerHeight;
-  const z = getEffectiveCameraZoom();
-  game.camera.x = Math.min(Math.max(0, WORLD_W - canvas.width / z), Math.max(0, game.camera.x));
-  game.camera.y = Math.min(Math.max(0, WORLD_H - canvas.height / z), Math.max(0, game.camera.y));
+  const clamped = clampIsoCamera(game.camera.x, game.camera.y, getEffectiveCameraZoom());
+  game.camera.x = clamped.x;
+  game.camera.y = clamped.y;
 }
 window.addEventListener('resize', resizeCanvas);
 resizeCanvas();
 
 function centerCameraOnWorld(wx, wy) {
   const z = getEffectiveCameraZoom();
-  game.camera.x = Math.min(Math.max(0, WORLD_W - canvas.width / z), Math.max(0, wx - (canvas.width * 0.5) / z));
-  game.camera.y = Math.min(Math.max(0, WORLD_H - canvas.height / z), Math.max(0, wy - (canvas.height * 0.5) / z));
+  const iso = worldToIso(wx, wy);
+  const clamped = clampIsoCamera(iso.x - (canvas.width * 0.5) / z, iso.y - (canvas.height * 0.5) / z, z);
+  game.camera.x = clamped.x;
+  game.camera.y = clamped.y;
 }
 
 function updateCamera(dt) {
-  const spd = 680 / getEffectiveCameraZoom();
   const z = getEffectiveCameraZoom();
-  const maxCamX = Math.max(0, WORLD_W - canvas.width / z);
-  const maxCamY = Math.max(0, WORLD_H - canvas.height / z);
-  if (game.keys['ArrowLeft'] || game.keys['KeyA']) game.camera.x = Math.max(0, game.camera.x - spd * dt);
-  if (game.keys['ArrowRight'] || game.keys['KeyD']) game.camera.x = Math.min(maxCamX, game.camera.x + spd * dt);
-  if (game.keys['ArrowUp'] || game.keys['KeyW']) game.camera.y = Math.max(0, game.camera.y - spd * dt);
-  if (game.keys['ArrowDown'] || game.keys['KeyS']) game.camera.y = Math.min(maxCamY, game.camera.y + spd * dt);
+  const spd = 720 / z;
+  let nx = game.camera.x;
+  let ny = game.camera.y;
+  if (game.keys['ArrowLeft'] || game.keys['KeyA']) nx -= spd * dt;
+  if (game.keys['ArrowRight'] || game.keys['KeyD']) nx += spd * dt;
+  if (game.keys['ArrowUp'] || game.keys['KeyW']) ny -= spd * dt;
+  if (game.keys['ArrowDown'] || game.keys['KeyS']) ny += spd * dt;
+  const clamped = clampIsoCamera(nx, ny, z);
+  game.camera.x = clamped.x;
+  game.camera.y = clamped.y;
 }
 
 function clearCurrentSelection() {
@@ -4646,19 +4690,28 @@ function toggleTouchBoxMode() {
   }
 }
 
-function findEntityAtWorld(wx, wy) {
+function findEntityAtWorld(wx, wy, clickIsoX, clickIsoY) {
   let clicked = null;
   for (let i = game.units.length - 1; i >= 0; i--) {
     const u = game.units[i];
     if (!isWorldVisible(u.x, u.y)) continue;
-    if (Math.hypot(u.x - wx, u.y - wy) <= 30) { clicked = u; break; }
+    const uIso = worldToIso(u.x, u.y);
+    const hitDx = (clickIsoX - uIso.x) / 26;
+    const hitDy = (clickIsoY - (uIso.y - 26)) / 38;
+    if (Math.hypot(hitDx, hitDy) <= 1.15 || Math.hypot(u.x - wx, u.y - wy) <= 30) {
+      clicked = u;
+      break;
+    }
   }
   if (!clicked) {
     for (let i = game.buildings.length - 1; i >= 0; i--) {
       const b = game.buildings[i];
       const bx0 = b.gx * TILE_SIZE, by0 = b.gy * TILE_SIZE;
       const bs = b.size * TILE_SIZE;
-      if (wx >= bx0 && wx <= bx0 + bs && wy >= by0 && wy <= by0 + bs) {
+      const bIso = worldToIso(bx0 + bs * 0.5, by0 + bs * 0.5);
+      const inFootprint = (wx >= bx0 && wx <= bx0 + bs && wy >= by0 && wy <= by0 + bs);
+      const inIsoSprite = Math.hypot((clickIsoX - bIso.x) / (b.size * 28), (clickIsoY - (bIso.y - b.size * 14)) / (b.size * 24)) <= 1.05;
+      if (inFootprint || inIsoSprite) {
         if (isAlly(b.owner, netState.mySlot) || isWorldVisible(bx0 + bs / 2, by0 + bs / 2)) {
           clicked = b;
           break;
@@ -4669,8 +4722,9 @@ function findEntityAtWorld(wx, wy) {
   return clicked;
 }
 
-function handlePrimaryTapOrClick(wx, wy, isDoubleTap = false) {
+function handlePrimaryTapOrClick(wx, wy, isDoubleTap = false, clickIsoX = null, clickIsoY = null) {
   if (!game.started || game.over) return;
+  const isoPt = (clickIsoX !== null && clickIsoY !== null) ? { x: clickIsoX, y: clickIsoY } : worldToIso(wx, wy);
 
   if (game.placementMode && !game.spectating) {
     const gx = Math.floor(wx / TILE_SIZE);
@@ -4685,7 +4739,7 @@ function handlePrimaryTapOrClick(wx, wy, isDoubleTap = false) {
     return;
   }
 
-  const clicked = findEntityAtWorld(wx, wy);
+  const clicked = findEntityAtWorld(wx, wy, isoPt.x, isoPt.y);
 
   if (clicked && (game.spectating || isAlly(clicked.owner, netState.mySlot))) {
     if (!game.spectating && clicked.gx !== undefined && clicked.owner === netState.mySlot && clicked.hp < clicked.maxHp) {
@@ -4716,7 +4770,7 @@ function handlePrimaryTapOrClick(wx, wy, isDoubleTap = false) {
 
   const ownedSelected = game.selection.filter(e => e.owner === netState.mySlot);
   if (ownedSelected.length > 0) {
-    issueSmartCommand(wx, wy, isDoubleTap);
+    issueSmartCommand(wx, wy, isDoubleTap, isoPt.x, isoPt.y);
   } else {
     game.selection = [];
     refreshSelectionUI();
@@ -4747,16 +4801,19 @@ canvas.addEventListener('wheel', e => {
 
 canvas.addEventListener('mousedown', e => {
   if (!game.started || game.over) return;
-  const wPos = screenToWorld(e.clientX, e.clientY);
-  const wx = wPos.x;
-  const wy = wPos.y;
+  const isoPos = screenToIso(e.clientX, e.clientY);
+  const wPos = isoToWorld(isoPos.x, isoPos.y);
 
   if (e.button === 0) {
     game.mouse.down = true;
-    game.mouse.startX = wx;
-    game.mouse.startY = wy;
-    game.mouse.worldX = wx;
-    game.mouse.worldY = wy;
+    game.mouse.startX = wPos.x;
+    game.mouse.startY = wPos.y;
+    game.mouse.startIsoX = isoPos.x;
+    game.mouse.startIsoY = isoPos.y;
+    game.mouse.worldX = wPos.x;
+    game.mouse.worldY = wPos.y;
+    game.mouse.isoX = isoPos.x;
+    game.mouse.isoY = isoPos.y;
     game.mouse.drag = false;
   } else if (e.button === 2 && !game.spectating) {
     if (game.placementMode) {
@@ -4764,17 +4821,20 @@ canvas.addEventListener('mousedown', e => {
       refreshSelectionUI();
       return;
     }
-    issueSmartCommand(wx, wy, false);
+    issueSmartCommand(wPos.x, wPos.y, false, isoPos.x, isoPos.y);
   }
 });
 
 canvas.addEventListener('mousemove', e => {
-  const wPos = screenToWorld(e.clientX, e.clientY);
+  const isoPos = screenToIso(e.clientX, e.clientY);
+  const wPos = isoToWorld(isoPos.x, isoPos.y);
   game.mouse.x = e.clientX;
   game.mouse.y = e.clientY;
+  game.mouse.isoX = isoPos.x;
+  game.mouse.isoY = isoPos.y;
   game.mouse.worldX = wPos.x;
   game.mouse.worldY = wPos.y;
-  if (game.mouse.down && Math.hypot(game.mouse.worldX - game.mouse.startX, game.mouse.worldY - game.mouse.startY) > 8) {
+  if (game.mouse.down && Math.hypot(isoPos.x - game.mouse.startIsoX, isoPos.y - game.mouse.startIsoY) > 8) {
     game.mouse.drag = true;
   }
 });
@@ -4782,19 +4842,19 @@ canvas.addEventListener('mousemove', e => {
 canvas.addEventListener('mouseup', e => {
   if (e.button !== 0 || !game.mouse.down) return;
   game.mouse.down = false;
-  const wPos = screenToWorld(e.clientX, e.clientY);
-  const wx = wPos.x;
-  const wy = wPos.y;
+  const isoPos = screenToIso(e.clientX, e.clientY);
+  const wPos = isoToWorld(isoPos.x, isoPos.y);
 
   if (game.mouse.drag) {
-    const x0 = Math.min(game.mouse.startX, wx);
-    const x1 = Math.max(game.mouse.startX, wx);
-    const y0 = Math.min(game.mouse.startY, wy);
-    const y1 = Math.max(game.mouse.startY, wy);
-    const boxed = game.units.filter(u =>
-      (game.spectating || u.owner === netState.mySlot) &&
-      u.x >= x0 && u.x <= x1 && u.y >= y0 && u.y <= y1
-    );
+    const ix0 = Math.min(game.mouse.startIsoX, isoPos.x);
+    const ix1 = Math.max(game.mouse.startIsoX, isoPos.x);
+    const iy0 = Math.min(game.mouse.startIsoY, isoPos.y);
+    const iy1 = Math.max(game.mouse.startIsoY, isoPos.y);
+    const boxed = game.units.filter(u => {
+      if (!game.spectating && u.owner !== netState.mySlot) return false;
+      const uIso = worldToIso(u.x, u.y);
+      return uIso.x >= ix0 && uIso.x <= ix1 && uIso.y >= iy0 && uIso.y <= iy1;
+    });
     if (boxed.length > 0) {
       playSfx('click');
       game.selection = boxed;
@@ -4808,7 +4868,7 @@ canvas.addEventListener('mouseup', e => {
     game.touch.lastTapTime = now;
     game.touch.lastTapX = e.clientX;
     game.touch.lastTapY = e.clientY;
-    handlePrimaryTapOrClick(wx, wy, isDouble);
+    handlePrimaryTapOrClick(wPos.x, wPos.y, isDouble, isoPos.x, isoPos.y);
   }
 });
 
@@ -4817,7 +4877,8 @@ canvas.addEventListener('touchstart', e => {
   e.preventDefault();
   if (e.touches.length === 1) {
     const t = e.touches[0];
-    const wPos = screenToWorld(t.clientX, t.clientY);
+    const isoPos = screenToIso(t.clientX, t.clientY);
+    const wPos = isoToWorld(isoPos.x, isoPos.y);
     game.touch.active = true;
     game.touch.pinching = false;
     game.touch.moved = false;
@@ -4825,6 +4886,8 @@ canvas.addEventListener('touchstart', e => {
     game.touch.startY = t.clientY;
     game.touch.lastX = t.clientX;
     game.touch.lastY = t.clientY;
+    game.mouse.isoX = isoPos.x;
+    game.mouse.isoY = isoPos.y;
     game.mouse.worldX = wPos.x;
     game.mouse.worldY = wPos.y;
 
@@ -4833,6 +4896,8 @@ canvas.addEventListener('touchstart', e => {
       game.mouse.down = true;
       game.mouse.startX = wPos.x;
       game.mouse.startY = wPos.y;
+      game.mouse.startIsoX = isoPos.x;
+      game.mouse.startIsoY = isoPos.y;
       game.mouse.drag = false;
     } else {
       game.touch.panning = true;
@@ -4852,9 +4917,12 @@ canvas.addEventListener('touchmove', e => {
   e.preventDefault();
   if (e.touches.length === 1 && game.touch.active) {
     const t = e.touches[0];
-    const wPos = screenToWorld(t.clientX, t.clientY);
+    const isoPos = screenToIso(t.clientX, t.clientY);
+    const wPos = isoToWorld(isoPos.x, isoPos.y);
     game.mouse.x = t.clientX;
     game.mouse.y = t.clientY;
+    game.mouse.isoX = isoPos.x;
+    game.mouse.isoY = isoPos.y;
     game.mouse.worldX = wPos.x;
     game.mouse.worldY = wPos.y;
 
@@ -4868,10 +4936,9 @@ canvas.addEventListener('touchmove', e => {
       const z = getEffectiveCameraZoom();
       const dx = (t.clientX - game.touch.lastX) / z;
       const dy = (t.clientY - game.touch.lastY) / z;
-      const maxCamX = Math.max(0, WORLD_W - canvas.width / z);
-      const maxCamY = Math.max(0, WORLD_H - canvas.height / z);
-      game.camera.x = Math.min(maxCamX, Math.max(0, game.camera.x - dx));
-      game.camera.y = Math.min(maxCamY, Math.max(0, game.camera.y - dy));
+      const clamped = clampIsoCamera(game.camera.x - dx, game.camera.y - dy, z);
+      game.camera.x = clamped.x;
+      game.camera.y = clamped.y;
     }
     game.touch.lastX = t.clientX;
     game.touch.lastY = t.clientY;
@@ -4893,14 +4960,15 @@ canvas.addEventListener('touchend', e => {
     if (game.touch.boxMode && game.mouse.down) {
       game.mouse.down = false;
       if (game.mouse.drag) {
-        const x0 = Math.min(game.mouse.startX, game.mouse.worldX);
-        const x1 = Math.max(game.mouse.startX, game.mouse.worldX);
-        const y0 = Math.min(game.mouse.startY, game.mouse.worldY);
-        const y1 = Math.max(game.mouse.startY, game.mouse.worldY);
-        const boxed = game.units.filter(u =>
-          (game.spectating || u.owner === netState.mySlot) &&
-          u.x >= x0 && u.x <= x1 && u.y >= y0 && u.y <= y1
-        );
+        const ix0 = Math.min(game.mouse.startIsoX, game.mouse.isoX);
+        const ix1 = Math.max(game.mouse.startIsoX, game.mouse.isoX);
+        const iy0 = Math.min(game.mouse.startIsoY, game.mouse.isoY);
+        const iy1 = Math.max(game.mouse.startIsoY, game.mouse.isoY);
+        const boxed = game.units.filter(u => {
+          if (!game.spectating && u.owner !== netState.mySlot) return false;
+          const uIso = worldToIso(u.x, u.y);
+          return uIso.x >= ix0 && uIso.x <= ix1 && uIso.y >= iy0 && uIso.y <= iy1;
+        });
         if (boxed.length > 0) {
           playSfx('click');
           game.selection = boxed;
@@ -4908,8 +4976,9 @@ canvas.addEventListener('touchend', e => {
         game.mouse.drag = false;
         refreshSelectionUI();
       } else if (!game.touch.moved) {
-        const wPos = screenToWorld(game.touch.startX, game.touch.startY);
-        handlePrimaryTapOrClick(wPos.x, wPos.y, false);
+        const isoPos = screenToIso(game.touch.startX, game.touch.startY);
+        const wPos = isoToWorld(isoPos.x, isoPos.y);
+        handlePrimaryTapOrClick(wPos.x, wPos.y, false, isoPos.x, isoPos.y);
       }
     } else if (game.touch.active && !game.touch.moved && !game.touch.pinching) {
       const now = performance.now();
@@ -4918,8 +4987,9 @@ canvas.addEventListener('touchend', e => {
       game.touch.lastTapTime = now;
       game.touch.lastTapX = game.touch.startX;
       game.touch.lastTapY = game.touch.startY;
-      const wPos = screenToWorld(game.touch.startX, game.touch.startY);
-      handlePrimaryTapOrClick(wPos.x, wPos.y, isDouble);
+      const isoPos = screenToIso(game.touch.startX, game.touch.startY);
+      const wPos = isoToWorld(isoPos.x, isoPos.y);
+      handlePrimaryTapOrClick(wPos.x, wPos.y, isDouble, isoPos.x, isoPos.y);
     }
     game.touch.active = false;
     game.touch.panning = false;
@@ -4927,18 +4997,22 @@ canvas.addEventListener('touchend', e => {
   }
 });
 
-function issueSmartCommand(wx, wy, forceAttackMove = false) {
+function issueSmartCommand(wx, wy, forceAttackMove = false, clickIsoX = null, clickIsoY = null) {
   const owned = game.selection.filter(e => e.owner === netState.mySlot);
   if (owned.length === 0) return;
 
   playSfx('command');
   const ids = owned.map(e => e.id);
+  const isoPt = (clickIsoX !== null && clickIsoY !== null) ? { x: clickIsoX, y: clickIsoY } : worldToIso(wx, wy);
 
   let enemy = null;
   for (let i = 0; i < game.units.length; i++) {
     const u = game.units[i];
-    if (!isAlly(netState.mySlot, u.owner) && isWorldVisible(u.x, u.y) && Math.hypot(u.x - wx, u.y - wy) <= 30) {
-      enemy = u; break;
+    if (!isAlly(netState.mySlot, u.owner) && isWorldVisible(u.x, u.y)) {
+      const uIso = worldToIso(u.x, u.y);
+      if (Math.hypot(uIso.x - isoPt.x, (uIso.y - 24) - isoPt.y) <= 34 || Math.hypot(u.x - wx, u.y - wy) <= 30) {
+        enemy = u; break;
+      }
     }
   }
   if (!enemy) {
@@ -4971,10 +5045,10 @@ function issueSmartCommand(wx, wy, forceAttackMove = false) {
       }
     }
 
-    const mine = game.goldMines.find(m => m.gold > 0 && Math.hypot(m.x - wx, m.y - wy) <= 44);
+    const mine = game.goldMines.find(m => m.gold > 0 && Math.hypot(m.x - wx, m.y - wy) <= 46);
     if (mine) {
       enqueueNetCmd({ type: 'gather_mine', unitIds: ids, mineId: mine.id });
-      spawnFloatingText(mine.x, mine.y - 20, 'Mine Gold', '#ffe066');
+      spawnFloatingText(mine.x, mine.y - 12, 'Mine Gold', '#ffe066');
       return;
     }
 
@@ -4982,7 +5056,7 @@ function issueSmartCommand(wx, wy, forceAttackMove = false) {
     const tr = Math.floor(wy / TILE_SIZE);
     if (tr >= 0 && tr < MAP_ROWS && tc >= 0 && tc < MAP_COLS && game.terrain[tr][tc] === TERRAIN.FOREST) {
       enqueueNetCmd({ type: 'gather_tree', unitIds: ids, r: tr, c: tc });
-      spawnFloatingText(wx, wy - 12, 'Chop Lumber', '#7be843');
+      spawnFloatingText(wx, wy - 10, 'Chop Lumber', '#7be843');
       return;
     }
   }
@@ -5059,7 +5133,7 @@ function refreshSelectionUI() {
     nameEl.textContent = 'No Selection';
     typeEl.textContent = game.spectating ? 'Spectating Battlefield' : 'Tap or click to select';
     hpBox.style.display = 'none';
-    statsEl.innerHTML = 'Tap / Left-Click: Select or Command (Move / Attack / Gather)<br>Double-Tap / Click: Attack-Move &bull; Wheel / Pinch: Zoom';
+    statsEl.innerHTML = 'Tap / Left-Click: Select or Move / Attack / Gather<br>Double-Tap / Click: Attack-Move &bull; Wheel / Pinch: Zoom';
     if (lastRenderedSelectionKey !== 'none') {
       grid.innerHTML = '';
       lastRenderedSelectionKey = 'none';
@@ -5113,7 +5187,7 @@ function refreshSelectionUI() {
       const btn = document.createElement('button');
       btn.className = 'wc-btn cmd-btn cmd-btn-full-icon';
       btn.innerHTML = `
-        <canvas class="cmd-icon-full-canvas" width="82" height="78"></canvas>
+        <canvas class="cmd-icon-full-canvas" width="74" height="72"></canvas>
         <div class="cmd-overlay-info">
           <span class="cmd-overlay-label">${bLabel}</span>
           <span class="cmd-cost">${def.costG}🪙 ${def.costL}🌲</span>
@@ -5135,7 +5209,7 @@ function refreshSelectionUI() {
       const btn = document.createElement('button');
       btn.className = 'wc-btn cmd-btn cmd-btn-full-icon';
       btn.innerHTML = `
-        <canvas class="cmd-icon-full-canvas" width="82" height="78"></canvas>
+        <canvas class="cmd-icon-full-canvas" width="74" height="72"></canvas>
         <div class="cmd-overlay-info">
           <span class="cmd-overlay-label">${uLabel}</span>
           <span class="cmd-cost">${uDef.costG}🪙${uDef.costL ? ' ' + uDef.costL + '🌲' : ''}</span>
@@ -5158,7 +5232,7 @@ function refreshSelectionUI() {
       btn.className = 'wc-btn cmd-btn';
       btn.disabled = lvl >= 3;
       btn.innerHTML = `
-        <span style="font-size:20px;">${upKey === 'atk' ? '⚔️' : '🛡️'}</span>
+        <span style="font-size:18px;">${upKey === 'atk' ? '⚔️' : '🛡️'}</span>
         <span>${upKey === 'atk' ? 'Weapons' : 'Armor'} Lv.${lvl + 1}</span>
         <span class="cmd-cost">${lvl >= 3 ? 'MAXED' : `${costG}🪙 ${costL}🌲`}</span>
       `;
@@ -5257,7 +5331,7 @@ function showTooltip(msg) {
 }
 
 // =========================================================================
-// CLASH-STYLE 3D ISOMETRIC RENDERER (WITH OFFSCREEN TERRAIN CHUNKS,
+// TRUE 2:1 ISOMETRIC DIAMOND RENDERER (WITH OFFSCREEN TERRAIN CHUNKS,
 // OCCLUDED TROOP SILHOUETTES, FOW GHOSTS & RALLY FLAGS)
 // =========================================================================
 const TERRAIN_CHUNK_PX = 512;
@@ -5267,10 +5341,7 @@ function invalidateTerrainChunks() {
   terrainChunkCache.clear();
 }
 
-function drawDiamondTileToContext(targetCtx, wx, wy, tType, r, c) {
-  const cx = wx + TILE_SIZE * 0.5;
-  const cy = wy + TILE_SIZE * 0.5;
-
+function drawIsoDiamondTile(targetCtx, cx, cy, tType, r, c) {
   let tileSprite = null;
   if (tType === TERRAIN.ROAD && ENV_SPRITES.road) tileSprite = ENV_SPRITES.road;
   else if (tType === TERRAIN.BRIDGE && ENV_SPRITES.bridge) tileSprite = ENV_SPRITES.bridge;
@@ -5281,14 +5352,14 @@ function drawDiamondTileToContext(targetCtx, wx, wy, tType, r, c) {
   else if (ENV_SPRITES.grass) tileSprite = ENV_SPRITES.grass;
 
   if (tileSprite) {
-    const dw = TILE_SIZE * 2.04;
-    const dh = TILE_SIZE * 1.04;
+    const dw = ISO_TILE_W + 1.5;
+    const dh = ISO_TILE_H + 1.0;
     targetCtx.drawImage(tileSprite, cx - dw * 0.5, cy - dh * 0.5, dw, dh);
     return;
   }
 
-  const hw = TILE_SIZE;
-  const hh = TILE_SIZE * 0.5;
+  const hw = ISO_TILE_W * 0.5 + 0.6;
+  const hh = ISO_TILE_H * 0.5 + 0.4;
   targetCtx.beginPath();
   targetCtx.moveTo(cx, cy - hh);
   targetCtx.lineTo(cx + hw, cy);
@@ -5315,50 +5386,101 @@ function drawDiamondTileToContext(targetCtx, wx, wy, tType, r, c) {
   }
 }
 
-function getOrBakeTerrainChunk(chunkX, chunkY) {
+function getOrBakeIsoTerrainChunk(chunkX, chunkY) {
   const key = (chunkX << 16) | chunkY;
   let cached = terrainChunkCache.get(key);
   if (cached) return cached;
 
-  const pad = TILE_SIZE * 2;
+  const pad = 80;
   const c = document.createElement('canvas');
   c.width = TERRAIN_CHUNK_PX + pad * 2;
   c.height = TERRAIN_CHUNK_PX + pad * 2;
   const g = c.getContext('2d');
 
-  const worldX0 = chunkX * TERRAIN_CHUNK_PX;
-  const worldY0 = chunkY * TERRAIN_CHUNK_PX;
+  const isoX0 = chunkX * TERRAIN_CHUNK_PX;
+  const isoY0 = chunkY * TERRAIN_CHUNK_PX;
+  const isoX1 = isoX0 + TERRAIN_CHUNK_PX;
+  const isoY1 = isoY0 + TERRAIN_CHUNK_PX;
 
-  const startCol = Math.max(0, Math.floor((worldX0 - pad) / TILE_SIZE));
-  const endCol = Math.min(MAP_COLS - 1, Math.ceil((worldX0 + TERRAIN_CHUNK_PX + pad) / TILE_SIZE));
-  const startRow = Math.max(0, Math.floor((worldY0 - pad) / TILE_SIZE));
-  const endRow = Math.min(MAP_ROWS - 1, Math.ceil((worldY0 + TERRAIN_CHUNK_PX + pad) / TILE_SIZE));
+  const corners = [
+    isoToWorld(isoX0 - pad, isoY0 - pad),
+    isoToWorld(isoX1 + pad, isoY0 - pad),
+    isoToWorld(isoX0 - pad, isoY1 + pad),
+    isoToWorld(isoX1 + pad, isoY1 + pad)
+  ];
 
-  for (let r = startRow; r <= endRow; r++) {
-    const rowArr = game.terrain[r];
-    if (!rowArr) continue;
-    for (let col = startCol; col <= endCol; col++) {
-      const lx = col * TILE_SIZE - worldX0 + pad;
-      const ly = r * TILE_SIZE - worldY0 + pad;
-      drawDiamondTileToContext(g, lx, ly, rowArr[col], r, col);
+  let minCol = MAP_COLS - 1, maxCol = 0, minRow = MAP_ROWS - 1, maxRow = 0;
+  for (let i = 0; i < 4; i++) {
+    const gc = Math.floor(corners[i].x / TILE_SIZE);
+    const gr = Math.floor(corners[i].y / TILE_SIZE);
+    if (gc < minCol) minCol = gc;
+    if (gc > maxCol) maxCol = gc;
+    if (gr < minRow) minRow = gr;
+    if (gr > maxRow) maxRow = gr;
+  }
+  minCol = Math.max(0, minCol - 2);
+  maxCol = Math.min(MAP_COLS - 1, maxCol + 2);
+  minRow = Math.max(0, minRow - 2);
+  maxRow = Math.min(MAP_ROWS - 1, maxRow + 2);
+
+  // Painter's order (sum = r + c ascending) for seamless isometric diamond overlap
+  const minSum = minRow + minCol;
+  const maxSum = maxRow + maxCol;
+  for (let sum = minSum; sum <= maxSum; sum++) {
+    const rStart = Math.max(minRow, sum - maxCol);
+    const rEnd = Math.min(maxRow, sum - minCol);
+    for (let r = rStart; r <= rEnd; r++) {
+      const col = sum - r;
+      const isoCenter = worldToIso((col + 0.5) * TILE_SIZE, (r + 0.5) * TILE_SIZE);
+      if (isoCenter.x < isoX0 - pad || isoCenter.x > isoX1 + pad) continue;
+      if (isoCenter.y < isoY0 - pad || isoCenter.y > isoY1 + pad) continue;
+      drawIsoDiamondTile(g, isoCenter.x - isoX0 + pad, isoCenter.y - isoY0 + pad, game.terrain[r][col], r, col);
     }
   }
 
-  cached = { canvas: c, worldX: worldX0 - pad, worldY: worldY0 - pad };
+  cached = { canvas: c, isoX: isoX0 - pad, isoY: isoY0 - pad };
   terrainChunkCache.set(key, cached);
   return cached;
 }
 
+function getVisibleIsoGridBounds(viewIsoX0, viewIsoY0, viewIsoX1, viewIsoY1) {
+  const pts = [
+    isoToWorld(viewIsoX0, viewIsoY0),
+    isoToWorld(viewIsoX1, viewIsoY0),
+    isoToWorld(viewIsoX0, viewIsoY1),
+    isoToWorld(viewIsoX1, viewIsoY1)
+  ];
+  let minCol = MAP_COLS - 1, maxCol = 0, minRow = MAP_ROWS - 1, maxRow = 0;
+  for (let i = 0; i < 4; i++) {
+    const gc = Math.floor(pts[i].x / TILE_SIZE);
+    const gr = Math.floor(pts[i].y / TILE_SIZE);
+    if (gc < minCol) minCol = gc;
+    if (gc > maxCol) maxCol = gc;
+    if (gr < minRow) minRow = gr;
+    if (gr > maxRow) maxRow = gr;
+  }
+  return {
+    minCol: Math.max(0, minCol - 3),
+    maxCol: Math.min(MAP_COLS - 1, maxCol + 3),
+    minRow: Math.max(0, minRow - 3),
+    maxRow: Math.min(MAP_ROWS - 1, maxRow + 3)
+  };
+}
+
 function isUnitBehindBuilding(u) {
+  const uIso = worldToIso(u.x, u.y);
   for (let i = 0; i < game.buildings.length; i++) {
     const b = game.buildings[i];
-    const bx0 = b.gx * TILE_SIZE;
-    const by0 = b.gy * TILE_SIZE;
-    const bs = b.size * TILE_SIZE;
-    const bx1 = bx0 + bs;
-    const by1 = by0 + bs;
-    const bCenterY = by0 + bs * 0.55;
-    if (u.y < bCenterY && u.x >= bx0 - 16 && u.x <= bx1 + 16 && u.y >= by0 - bs * 0.55 && u.y <= by1) {
+    const bBottomIso = worldToIso((b.gx + b.size) * TILE_SIZE, (b.gy + b.size) * TILE_SIZE);
+    const bCenterIso = worldToIso((b.gx + b.size * 0.5) * TILE_SIZE, (b.gy + b.size * 0.5) * TILE_SIZE);
+    const halfW = b.size * ISO_TILE_W * 0.45;
+    const heightPx = b.size * ISO_TILE_H * 1.35;
+    if (
+      uIso.y < bBottomIso.y - 6 &&
+      uIso.x >= bCenterIso.x - halfW &&
+      uIso.x <= bCenterIso.x + halfW &&
+      uIso.y >= bBottomIso.y - heightPx
+    ) {
       return true;
     }
   }
@@ -5376,40 +5498,43 @@ function renderWorld() {
   ctx.scale(zoom, zoom);
   ctx.translate(-game.camera.x, -game.camera.y);
 
-  const startCol = Math.max(0, Math.floor(game.camera.x / TILE_SIZE) - 2);
-  const endCol = Math.min(MAP_COLS - 1, Math.ceil((game.camera.x + viewW) / TILE_SIZE) + 2);
-  const startRow = Math.max(0, Math.floor(game.camera.y / TILE_SIZE) - 2);
-  const endRow = Math.min(MAP_ROWS - 1, Math.ceil((game.camera.y + viewH) / TILE_SIZE) + 2);
+  const viewIsoX0 = game.camera.x - 100;
+  const viewIsoY0 = game.camera.y - 100;
+  const viewIsoX1 = game.camera.x + viewW + 100;
+  const viewIsoY1 = game.camera.y + viewH + 100;
 
-  // 1. Fast Offscreen Terrain Chunk Blit
-  const startChunkX = Math.max(0, Math.floor((game.camera.x - TILE_SIZE * 2) / TERRAIN_CHUNK_PX));
-  const endChunkX = Math.min(Math.ceil(WORLD_W / TERRAIN_CHUNK_PX) - 1, Math.floor((game.camera.x + viewW + TILE_SIZE * 2) / TERRAIN_CHUNK_PX));
-  const startChunkY = Math.max(0, Math.floor((game.camera.y - TILE_SIZE * 2) / TERRAIN_CHUNK_PX));
-  const endChunkY = Math.min(Math.ceil(WORLD_H / TERRAIN_CHUNK_PX) - 1, Math.floor((game.camera.y + viewH + TILE_SIZE * 2) / TERRAIN_CHUNK_PX));
+  // 1. Fast Offscreen Isometric Terrain Chunk Blit
+  const startChunkX = Math.floor(viewIsoX0 / TERRAIN_CHUNK_PX);
+  const endChunkX = Math.floor(viewIsoX1 / TERRAIN_CHUNK_PX);
+  const startChunkY = Math.floor(viewIsoY0 / TERRAIN_CHUNK_PX);
+  const endChunkY = Math.floor(viewIsoY1 / TERRAIN_CHUNK_PX);
 
   for (let cy = startChunkY; cy <= endChunkY; cy++) {
     for (let cx = startChunkX; cx <= endChunkX; cx++) {
-      const chunk = getOrBakeTerrainChunk(cx, cy);
-      ctx.drawImage(chunk.canvas, chunk.worldX, chunk.worldY);
+      const chunk = getOrBakeIsoTerrainChunk(cx, cy);
+      ctx.drawImage(chunk.canvas, chunk.isoX, chunk.isoY);
     }
   }
+
+  const visBounds = getVisibleIsoGridBounds(viewIsoX0, viewIsoY0, viewIsoX1, viewIsoY1);
 
   // 2. Gold Mines
   for (let i = 0; i < game.goldMines.length; i++) {
     const m = game.goldMines[i];
-    if (m.x < game.camera.x - 100 || m.x > game.camera.x + viewW + 100) continue;
-    if (m.y < game.camera.y - 100 || m.y > game.camera.y + viewH + 100) continue;
+    const mIso = worldToIso(m.x, m.y);
+    if (mIso.x < viewIsoX0 - 80 || mIso.x > viewIsoX1 + 80) continue;
+    if (mIso.y < viewIsoY0 - 80 || mIso.y > viewIsoY1 + 80) continue;
     drawGoldMineSprite(m);
   }
 
-  // 3. Y-Sorted Renderables (Trees, Mountains, Buildings, Ghost FOW Buildings, Units)
+  // 3. Isometric Depth-Sorted Renderables (gx + gy painter's depth)
   const renderList = [];
 
-  for (let r = startRow; r <= endRow; r++) {
-    for (let c = startCol; c <= endCol; c++) {
+  for (let r = visBounds.minRow; r <= visBounds.maxRow; r++) {
+    for (let c = visBounds.minCol; c <= visBounds.maxCol; c++) {
       const t = game.terrain[r][c];
       if (t === TERRAIN.FOREST || t === TERRAIN.MOUNTAIN) {
-        renderList.push({ kind: 'env', t, r, c, sortY: (r + 0.85) * TILE_SIZE });
+        renderList.push({ kind: 'env', t, r, c, sortDepth: (c + 0.5) + (r + 0.5) });
       }
     }
   }
@@ -5419,7 +5544,7 @@ function renderWorld() {
     const bx = (b.gx + b.size * 0.5) * TILE_SIZE;
     const by = (b.gy + b.size * 0.5) * TILE_SIZE;
     if (!isAlly(b.owner, netState.mySlot) && !isWorldVisible(bx, by)) continue;
-    renderList.push({ kind: 'bld', b, sortY: (b.gy + b.size) * TILE_SIZE });
+    renderList.push({ kind: 'bld', b, sortDepth: (b.gx + b.size * 0.5) + (b.gy + b.size * 0.5) });
   }
 
   for (let i = 0; i < game.rememberedBuildings.length; i++) {
@@ -5427,16 +5552,16 @@ function renderWorld() {
     const bx = (rb.gx + rb.size * 0.5) * TILE_SIZE;
     const by = (rb.gy + rb.size * 0.5) * TILE_SIZE;
     if (isWorldVisible(bx, by)) continue;
-    renderList.push({ kind: 'ghost_bld', b: rb, sortY: (rb.gy + rb.size) * TILE_SIZE });
+    renderList.push({ kind: 'ghost_bld', b: rb, sortDepth: (rb.gx + rb.size * 0.5) + (rb.gy + rb.size * 0.5) });
   }
 
   for (let i = 0; i < game.units.length; i++) {
     const u = game.units[i];
     if (!isAlly(u.owner, netState.mySlot) && !isWorldVisible(u.x, u.y)) continue;
-    renderList.push({ kind: 'unit', u, sortY: u.y });
+    renderList.push({ kind: 'unit', u, sortDepth: (u.x + u.y) / TILE_SIZE });
   }
 
-  renderList.sort((a, b) => a.sortY - b.sortY);
+  renderList.sort((a, b) => a.sortDepth - b.sortDepth);
 
   for (let i = 0; i < renderList.length; i++) {
     const item = renderList[i];
@@ -5466,38 +5591,42 @@ function renderWorld() {
     if (sel.gx === undefined || sel.owner !== netState.mySlot) continue;
     const def = BUILDING_DEFS[sel.type];
     if (!def || !def.train || def.train.length === 0) continue;
-    const sx = (sel.gx + sel.size * 0.5) * TILE_SIZE;
-    const sy = (sel.gy + sel.size * 0.5) * TILE_SIZE;
-    drawRallyFlag(sx, sy, sel.rallyX, sel.rallyY, SLOT_COLORS[sel.owner] || '#38bdf8', nowSec);
+    const sIso = worldToIso((sel.gx + sel.size * 0.5) * TILE_SIZE, (sel.gy + sel.size * 0.5) * TILE_SIZE);
+    const rIso = worldToIso(sel.rallyX, sel.rallyY);
+    drawRallyFlag(sIso.x, sIso.y, rIso.x, rIso.y, SLOT_COLORS[sel.owner] || '#38bdf8', nowSec);
   }
 
   // 4. Arcing Projectiles With Trails, Particles & Floating Combat Text
   for (let i = 0; i < game.projectiles.length; i++) {
     const p = game.projectiles[i];
     if (!isWorldVisible(p.x, p.y)) continue;
+    const pIso = worldToIso(p.x, p.y);
+    const sIso = worldToIso(p.startX, p.startY);
+    const tIso = worldToIso(p.tx, p.ty);
     const arcH = Math.sin((p.progress || 0) * Math.PI) * (p.arcPeak || 0);
-    const drawY = p.y - arcH;
-    const dx = p.tx - p.startX;
-    const dy = (p.ty - p.startY) - Math.cos((p.progress || 0) * Math.PI) * (p.arcPeak || 0) * 2.2;
+    const drawX = pIso.x;
+    const drawY = pIso.y - arcH;
+    const dx = tIso.x - sIso.x;
+    const dy = (tIso.y - sIso.y) - Math.cos((p.progress || 0) * Math.PI) * (p.arcPeak || 0) * 2.2;
     const ang = Math.atan2(dy, dx);
 
     ctx.save();
     if (p.kind === 'siege') {
       ctx.fillStyle = 'rgba(0,0,0,0.28)';
       ctx.beginPath();
-      ctx.ellipse(p.x, p.y + 4, 8, 4, 0, 0, Math.PI * 2);
+      ctx.ellipse(pIso.x, pIso.y + 2, 8, 4, 0, 0, Math.PI * 2);
       ctx.fill();
 
       ctx.strokeStyle = 'rgba(251, 146, 60, 0.55)';
       ctx.lineWidth = 4;
       ctx.beginPath();
-      ctx.moveTo(p.x - Math.cos(ang) * 18, drawY - Math.sin(ang) * 18);
-      ctx.lineTo(p.x, drawY);
+      ctx.moveTo(drawX - Math.cos(ang) * 18, drawY - Math.sin(ang) * 18);
+      ctx.lineTo(drawX, drawY);
       ctx.stroke();
 
       ctx.fillStyle = '#475569';
       ctx.beginPath();
-      ctx.arc(p.x, drawY, 7, 0, Math.PI * 2);
+      ctx.arc(drawX, drawY, 7, 0, Math.PI * 2);
       ctx.fill();
       ctx.strokeStyle = '#f97316';
       ctx.lineWidth = 2;
@@ -5506,13 +5635,13 @@ function renderWorld() {
       ctx.strokeStyle = p.color;
       ctx.lineWidth = 3;
       ctx.beginPath();
-      ctx.moveTo(p.x - Math.cos(ang) * 16, drawY - Math.sin(ang) * 16);
-      ctx.lineTo(p.x + Math.cos(ang) * 4, drawY + Math.sin(ang) * 4);
+      ctx.moveTo(drawX - Math.cos(ang) * 16, drawY - Math.sin(ang) * 16);
+      ctx.lineTo(drawX + Math.cos(ang) * 4, drawY + Math.sin(ang) * 4);
       ctx.stroke();
 
       ctx.fillStyle = '#ffffff';
       ctx.beginPath();
-      ctx.arc(p.x + Math.cos(ang) * 4, drawY + Math.sin(ang) * 4, 2.5, 0, Math.PI * 2);
+      ctx.arc(drawX + Math.cos(ang) * 4, drawY + Math.sin(ang) * 4, 2.5, 0, Math.PI * 2);
       ctx.fill();
     }
     ctx.restore();
@@ -5521,10 +5650,11 @@ function renderWorld() {
   for (let i = 0; i < game.particles.length; i++) {
     const pt = game.particles[i];
     if (!isWorldVisible(pt.x, pt.y)) continue;
+    const ptIso = worldToIso(pt.x, pt.y);
     ctx.fillStyle = pt.color;
     ctx.globalAlpha = Math.max(0, pt.life * 2);
     ctx.beginPath();
-    ctx.arc(pt.x, pt.y, 4, 0, Math.PI * 2);
+    ctx.arc(ptIso.x, ptIso.y - (pt.zOffset || 0), 4, 0, Math.PI * 2);
     ctx.fill();
     ctx.globalAlpha = 1;
   }
@@ -5534,33 +5664,45 @@ function renderWorld() {
   for (let i = 0; i < game.floatTexts.length; i++) {
     const ft = game.floatTexts[i];
     if (!isWorldVisible(ft.x, ft.y)) continue;
+    const ftIso = worldToIso(ft.x, ft.y);
     ctx.globalAlpha = Math.min(1, ft.life * 1.4);
     ctx.fillStyle = '#000';
-    ctx.fillText(ft.text, ft.x + 1, ft.y + 1);
+    ctx.fillText(ft.text, ftIso.x + 1, ftIso.y - 18 + 1);
     ctx.fillStyle = ft.color;
-    ctx.fillText(ft.text, ft.x, ft.y);
+    ctx.fillText(ft.text, ftIso.x, ftIso.y - 18);
     ctx.globalAlpha = 1;
   }
 
-  // 5. Building Placement Ghost
+  // 5. Isometric Diamond Building Placement Ghost
   if (game.placementMode && !game.spectating) {
     const def = BUILDING_DEFS[game.placementMode];
     const gx = Math.floor(game.mouse.worldX / TILE_SIZE);
     const gy = Math.floor(game.mouse.worldY / TILE_SIZE);
     const valid = canPlaceBuildingAt(gx, gy, def.size);
+    const topPt = worldToIso(gx * TILE_SIZE, gy * TILE_SIZE);
+    const rightPt = worldToIso((gx + def.size) * TILE_SIZE, gy * TILE_SIZE);
+    const botPt = worldToIso((gx + def.size) * TILE_SIZE, (gy + def.size) * TILE_SIZE);
+    const leftPt = worldToIso(gx * TILE_SIZE, (gy + def.size) * TILE_SIZE);
+
     ctx.fillStyle = valid ? 'rgba(72, 184, 29, 0.38)' : 'rgba(220, 38, 38, 0.42)';
     ctx.strokeStyle = valid ? '#7be843' : '#ff6b5b';
     ctx.lineWidth = 2.5;
-    ctx.fillRect(gx * TILE_SIZE, gy * TILE_SIZE, def.size * TILE_SIZE, def.size * TILE_SIZE);
-    ctx.strokeRect(gx * TILE_SIZE, gy * TILE_SIZE, def.size * TILE_SIZE, def.size * TILE_SIZE);
+    ctx.beginPath();
+    ctx.moveTo(topPt.x, topPt.y);
+    ctx.lineTo(rightPt.x, rightPt.y);
+    ctx.lineTo(botPt.x, botPt.y);
+    ctx.lineTo(leftPt.x, leftPt.y);
+    ctx.closePath();
+    ctx.fill();
+    ctx.stroke();
   }
 
-  // 6. Drag Selection Box
+  // 6. Drag Selection Box (in Isometric Screen-Space)
   if (game.mouse.drag) {
-    const x0 = Math.min(game.mouse.startX, game.mouse.worldX);
-    const y0 = Math.min(game.mouse.startY, game.mouse.worldY);
-    const w = Math.abs(game.mouse.worldX - game.mouse.startX);
-    const h = Math.abs(game.mouse.worldY - game.mouse.startY);
+    const x0 = Math.min(game.mouse.startIsoX, game.mouse.isoX);
+    const y0 = Math.min(game.mouse.startIsoY, game.mouse.isoY);
+    const w = Math.abs(game.mouse.isoX - game.mouse.startIsoX);
+    const h = Math.abs(game.mouse.isoY - game.mouse.startIsoY);
     ctx.fillStyle = 'rgba(123, 232, 67, 0.16)';
     ctx.strokeStyle = '#7be843';
     ctx.lineWidth = 2;
@@ -5568,15 +5710,24 @@ function renderWorld() {
     ctx.strokeRect(x0, y0, w, h);
   }
 
-  // 7. Fog of War Shroud & Unexplored Darkness
+  // 7. Isometric Diamond Fog of War Shroud & Unexplored Darkness
   if (!game.spectating && game.fog) {
-    for (let r = startRow; r <= endRow; r++) {
+    const hw = ISO_TILE_W * 0.5 + 0.7;
+    const hh = ISO_TILE_H * 0.5 + 0.45;
+    for (let r = visBounds.minRow; r <= visBounds.maxRow; r++) {
       const rowOffset = r * MAP_COLS;
-      for (let c = startCol; c <= endCol; c++) {
+      for (let c = visBounds.minCol; c <= visBounds.maxCol; c++) {
         const f = game.fog[rowOffset + c];
         if (f === 2) continue;
+        const isoCenter = worldToIso((c + 0.5) * TILE_SIZE, (r + 0.5) * TILE_SIZE);
         ctx.fillStyle = f === 0 ? 'rgba(6, 10, 5, 0.94)' : 'rgba(10, 16, 8, 0.52)';
-        ctx.fillRect(c * TILE_SIZE, r * TILE_SIZE, TILE_SIZE + 0.6, TILE_SIZE + 0.6);
+        ctx.beginPath();
+        ctx.moveTo(isoCenter.x, isoCenter.y - hh);
+        ctx.lineTo(isoCenter.x + hw, isoCenter.y);
+        ctx.lineTo(isoCenter.x, isoCenter.y + hh);
+        ctx.lineTo(isoCenter.x - hw, isoCenter.y);
+        ctx.closePath();
+        ctx.fill();
       }
     }
   }
@@ -5585,8 +5736,9 @@ function renderWorld() {
 }
 
 function drawTreeSprite(r, c) {
-  const wx = (c + 0.5) * TILE_SIZE;
-  const wy = (r + 0.85) * TILE_SIZE;
+  const iso = worldToIso((c + 0.5) * TILE_SIZE, (r + 0.5) * TILE_SIZE);
+  const wx = iso.x;
+  const wy = iso.y + 8;
   const wood = game.treeWood[r][c] || 100;
 
   if (ENV_SPRITES.treeStages && ENV_SPRITES.treeStages.length === 3) {
@@ -5632,8 +5784,9 @@ function drawTreeSprite(r, c) {
 }
 
 function drawMountainSprite(r, c) {
-  const wx = (c + 0.5) * TILE_SIZE;
-  const wy = (r + 0.9) * TILE_SIZE;
+  const iso = worldToIso((c + 0.5) * TILE_SIZE, (r + 0.5) * TILE_SIZE);
+  const wx = iso.x;
+  const wy = iso.y + 10;
   if (ENV_SPRITES.mountain) {
     const sp = ENV_SPRITES.mountain;
     const targetH = TILE_SIZE * 2.25;
@@ -5659,38 +5812,46 @@ function drawMountainSprite(r, c) {
 }
 
 function drawGoldMineSprite(m) {
+  const iso = worldToIso(m.x, m.y);
+  const mx = iso.x;
+  const my = iso.y;
   if (ENV_SPRITES.goldmine) {
     const sp = ENV_SPRITES.goldmine;
-    const targetH = TILE_SIZE * 2.55;
+    const targetH = TILE_SIZE * 2.65;
     const sc = targetH / sp.height;
     const dw = sp.width * sc;
-    ctx.drawImage(sp, m.x - dw * 0.5, m.y + TILE_SIZE * 0.85 - targetH, dw, targetH);
+    ctx.drawImage(sp, mx - dw * 0.5, my + 24 - targetH, dw, targetH);
   } else {
     ctx.fillStyle = '#78350f';
     ctx.beginPath();
-    ctx.arc(m.x, m.y, 28, Math.PI, 0);
+    ctx.arc(mx, my, 28, Math.PI, 0);
     ctx.fill();
     ctx.fillStyle = '#facc15';
     ctx.beginPath();
-    ctx.arc(m.x - 10, m.y + 4, 8, 0, Math.PI * 2);
-    ctx.arc(m.x + 12, m.y + 3, 7, 0, Math.PI * 2);
+    ctx.arc(mx - 10, my + 4, 8, 0, Math.PI * 2);
+    ctx.arc(mx + 12, my + 3, 7, 0, Math.PI * 2);
     ctx.fill();
   }
 
   ctx.font = '900 11px Nunito, sans-serif';
   ctx.textAlign = 'center';
   ctx.fillStyle = '#000';
-  ctx.fillText(`🪙 ${Math.floor(m.gold)}`, m.x + 1, m.y + 28);
+  ctx.fillText(`🪙 ${Math.floor(m.gold)}`, mx + 1, my + 30);
   ctx.fillStyle = m.gold > 0 ? '#ffe066' : '#94a3b8';
-  ctx.fillText(`🪙 ${Math.floor(m.gold)}`, m.x, m.y + 27);
+  ctx.fillText(`🪙 ${Math.floor(m.gold)}`, mx, my + 29);
 }
 
 function drawBuildingSprite(b, nowSec, isGhost = false) {
-  const bx0 = b.gx * TILE_SIZE;
-  const by0 = b.gy * TILE_SIZE;
+  const topPt = worldToIso(b.gx * TILE_SIZE, b.gy * TILE_SIZE);
+  const rightPt = worldToIso((b.gx + b.size) * TILE_SIZE, b.gy * TILE_SIZE);
+  const botPt = worldToIso((b.gx + b.size) * TILE_SIZE, (b.gy + b.size) * TILE_SIZE);
+  const leftPt = worldToIso(b.gx * TILE_SIZE, (b.gy + b.size) * TILE_SIZE);
+  const centerPt = worldToIso((b.gx + b.size * 0.5) * TILE_SIZE, (b.gy + b.size * 0.5) * TILE_SIZE);
+
+  const cx = centerPt.x;
+  const bottomY = botPt.y;
+  const footprintW = rightPt.x - leftPt.x;
   const bs = b.size * TILE_SIZE;
-  const cx = bx0 + bs * 0.5;
-  const bottomY = by0 + bs;
   const isSel = !isGhost && game.selection.includes(b);
   const fKey = game.playerFactions[b.owner] || 'humans';
   const f = FACTIONS[fKey] || FACTIONS.humans;
@@ -5705,7 +5866,11 @@ function drawBuildingSprite(b, nowSec, isGhost = false) {
     ctx.strokeStyle = '#7be843';
     ctx.lineWidth = 3;
     ctx.beginPath();
-    ctx.ellipse(cx, bottomY - bs * 0.25, bs * 0.56, bs * 0.34, 0, 0, Math.PI * 2);
+    ctx.moveTo(topPt.x, topPt.y);
+    ctx.lineTo(rightPt.x, rightPt.y);
+    ctx.lineTo(botPt.x, botPt.y);
+    ctx.lineTo(leftPt.x, leftPt.y);
+    ctx.closePath();
     ctx.stroke();
   }
 
@@ -5714,14 +5879,14 @@ function drawBuildingSprite(b, nowSec, isGhost = false) {
   const sprite = fSprites && fSprites[b.type] ? fSprites[b.type][stageIdx] : null;
 
   if (sprite) {
-    const heightScale = b.type === 'tower' ? 1.65 : (b.size === 3 ? 1.35 : 1.25);
-    const targetH = bs * heightScale;
-    const sc = targetH / sprite.height;
-    const dw = sprite.width * sc;
-    ctx.drawImage(sprite, cx - dw * 0.5, bottomY - targetH + 6, dw, targetH);
+    const widthScale = b.type === 'tower' ? 0.72 : (b.size === 3 ? 0.94 : 0.88);
+    const targetW = footprintW * widthScale;
+    const sc = targetW / sprite.width;
+    const dh = sprite.height * sc;
+    ctx.drawImage(sprite, cx - targetW * 0.5, bottomY - dh + 4, targetW, dh);
   } else {
     ctx.save();
-    ctx.translate(cx, bottomY - bs * 0.35);
+    ctx.translate(cx, centerPt.y);
     if (!b.completed) ctx.globalAlpha = isGhost ? 0.35 : (0.55 + (b.buildProgress / 100) * 0.45);
     drawProceduralBuildingIcon(ctx, fKey, b.type);
     ctx.restore();
@@ -5734,21 +5899,27 @@ function drawBuildingSprite(b, nowSec, isGhost = false) {
     ctx.strokeStyle = 'rgba(148, 163, 184, 0.75)';
     ctx.lineWidth = 1.5;
     ctx.setLineDash([4, 4]);
-    ctx.strokeRect(bx0 + 4, by0 + 4, bs - 8, bs - 8);
+    ctx.beginPath();
+    ctx.moveTo(topPt.x, topPt.y);
+    ctx.lineTo(rightPt.x, rightPt.y);
+    ctx.lineTo(botPt.x, botPt.y);
+    ctx.lineTo(leftPt.x, leftPt.y);
+    ctx.closePath();
+    ctx.stroke();
     ctx.setLineDash([]);
     ctx.fillStyle = 'rgba(15, 23, 42, 0.85)';
-    ctx.fillRect(cx - 26, by0 - 12, 52, 13);
+    ctx.fillRect(cx - 26, topPt.y - 16, 52, 13);
     ctx.fillStyle = '#cbd5e1';
     ctx.font = '800 9px Nunito, sans-serif';
     ctx.textAlign = 'center';
-    ctx.fillText('LAST SEEN', cx, by0 - 2);
+    ctx.fillText('LAST SEEN', cx, topPt.y - 6);
     ctx.restore();
     return;
   }
 
   ctx.fillStyle = SLOT_COLORS[b.owner] || f.themeColor;
   ctx.beginPath();
-  ctx.arc(bx0 + 10, by0 + 10, 6, 0, Math.PI * 2);
+  ctx.arc(leftPt.x + 12, leftPt.y - 4, 6, 0, Math.PI * 2);
   ctx.fill();
   ctx.strokeStyle = '#000';
   ctx.lineWidth = 1.5;
@@ -5757,7 +5928,7 @@ function drawBuildingSprite(b, nowSec, isGhost = false) {
   if (isSel || b.hp < b.maxHp || !b.completed) {
     const barW = Math.max(46, bs * 0.78);
     const barX = cx - barW * 0.5;
-    const barY = by0 - 10;
+    const barY = topPt.y - 18;
     ctx.fillStyle = '#1a0808';
     ctx.fillRect(barX - 1, barY - 1, barW + 2, 8);
     const pct = Math.max(0, Math.min(1, b.hp / b.maxHp));
@@ -5809,14 +5980,15 @@ function drawRallyFlag(sx, sy, rx, ry, color, nowSec) {
 }
 
 function getTroopRenderHeight(uType) {
-  return uType === 'worker' ? 88 : (uType === 'ranged' ? 104 : (uType === 'infantry' ? 120 : 148));
+  return uType === 'worker' ? 76 : (uType === 'ranged' ? 88 : (uType === 'infantry' ? 98 : 118));
 }
 
 function getTroopProceduralScale(uType) {
-  return uType === 'worker' ? 2.1 : (uType === 'ranged' ? 2.4 : (uType === 'infantry' ? 2.75 : 3.4));
+  return uType === 'worker' ? 1.85 : (uType === 'ranged' ? 2.1 : (uType === 'infantry' ? 2.35 : 2.8));
 }
 
 function drawOccludedUnitOutline(u, nowSec) {
+  const uIso = worldToIso(u.x, u.y);
   const fKey = game.playerFactions[u.owner] || 'humans';
   const f = FACTIONS[fKey] || FACTIONS.humans;
   const col = SLOT_COLORS[u.owner] || f.themeColor;
@@ -5829,13 +6001,13 @@ function drawOccludedUnitOutline(u, nowSec) {
   ctx.strokeStyle = col;
   ctx.lineWidth = 3;
   ctx.beginPath();
-  ctx.ellipse(u.x, u.y + 6, 22, 11, 0, 0, Math.PI * 2);
+  ctx.ellipse(uIso.x, uIso.y + 4, 20, 10, 0, 0, Math.PI * 2);
   ctx.stroke();
 
-  const bodyW = u.type === 'cavalry' || u.type === 'siege' ? 44 : 30;
+  const bodyW = u.type === 'cavalry' || u.type === 'siege' ? 40 : 28;
   const bodyH = targetH * 0.62;
-  const bx = u.x - bodyW * 0.5;
-  const by = u.y - bodyH + 6;
+  const bx = uIso.x - bodyW * 0.5;
+  const by = uIso.y - bodyH + 4;
 
   ctx.fillStyle = col;
   ctx.globalAlpha = 0.22;
@@ -5854,7 +6026,7 @@ function drawOccludedUnitOutline(u, nowSec) {
 
   ctx.fillStyle = col;
   ctx.beginPath();
-  ctx.arc(u.x, by - 7, 5, 0, Math.PI * 2);
+  ctx.arc(uIso.x, by - 7, 5, 0, Math.PI * 2);
   ctx.fill();
   ctx.strokeStyle = '#ffffff';
   ctx.lineWidth = 1.5;
@@ -5864,9 +6036,11 @@ function drawOccludedUnitOutline(u, nowSec) {
 }
 
 function drawUnitSprite(u, nowSec) {
+  const uIso = worldToIso(u.x, u.y);
+  const ux = uIso.x;
+  const uy = uIso.y;
   const isSel = game.selection.includes(u);
   const fKey = game.playerFactions[u.owner] || 'humans';
-  const f = FACTIONS[fKey] || FACTIONS.humans;
   const isMoving = u.state === 'move' || u.state === 'attack_move' || (u.path && u.path.length > 0);
   const isActing = (u.state === 'attack' && u.atkCooldown > 0.6) || (u.state === 'build') || (u.gatherTimer > 0.8);
   const bob = isMoving ? Math.abs(Math.sin(nowSec * 12 + u.idSeed)) * 6 : 0;
@@ -5875,13 +6049,13 @@ function drawUnitSprite(u, nowSec) {
     ctx.strokeStyle = '#7be843';
     ctx.lineWidth = 3;
     ctx.beginPath();
-    ctx.ellipse(u.x, u.y + 6, 22, 11, 0, 0, Math.PI * 2);
+    ctx.ellipse(ux, uy + 4, 20, 10, 0, 0, Math.PI * 2);
     ctx.stroke();
   }
 
   ctx.fillStyle = 'rgba(0,0,0,0.34)';
   ctx.beginPath();
-  ctx.ellipse(u.x, u.y + 6, 18, 8, 0, 0, Math.PI * 2);
+  ctx.ellipse(ux, uy + 4, 16, 7, 0, 0, Math.PI * 2);
   ctx.fill();
 
   const tSprites = TROOP_SPRITES[fKey];
@@ -5903,13 +6077,13 @@ function drawUnitSprite(u, nowSec) {
     const dw = sp.width * sc;
 
     ctx.save();
-    ctx.translate(u.x, u.y + 8 - bob);
+    ctx.translate(ux, uy + 6 - bob);
     if (u.facing < 0) ctx.scale(-1, 1);
     ctx.drawImage(sp, -dw * 0.5, -targetH, dw, targetH);
     ctx.restore();
   } else {
     ctx.save();
-    ctx.translate(u.x, u.y - bob);
+    ctx.translate(ux, uy - bob);
     drawProceduralUnit(ctx, fKey, u.type, nowSec, u.facing, getTroopProceduralScale(u.type));
     ctx.restore();
   }
@@ -5917,7 +6091,7 @@ function drawUnitSprite(u, nowSec) {
   if (u.cargoGold > 0 || u.cargoLumber > 0) {
     ctx.fillStyle = u.cargoGold > 0 ? '#facc15' : '#854d0e';
     ctx.beginPath();
-    ctx.arc(u.x + (u.facing * 14), u.y - 36 - bob, 8, 0, Math.PI * 2);
+    ctx.arc(ux + (u.facing * 14), uy - 34 - bob, 7, 0, Math.PI * 2);
     ctx.fill();
     ctx.strokeStyle = '#000';
     ctx.lineWidth = 2;
@@ -5925,11 +6099,11 @@ function drawUnitSprite(u, nowSec) {
   }
 
   if (isSel || u.hp < u.maxHp) {
-    const bw = 44;
+    const bw = 42;
     ctx.fillStyle = '#1a0808';
-    ctx.fillRect(u.x - bw * 0.5 - 1, u.y - 78, bw + 2, 7);
+    ctx.fillRect(ux - bw * 0.5 - 1, uy - 72, bw + 2, 7);
     ctx.fillStyle = isAlly(u.owner, netState.mySlot) ? '#4ade80' : '#ef4444';
-    ctx.fillRect(u.x - bw * 0.5, u.y - 77, bw * Math.max(0, u.hp / u.maxHp), 5);
+    ctx.fillRect(ux - bw * 0.5, uy - 71, bw * Math.max(0, u.hp / u.maxHp), 5);
   }
 }
 
@@ -6067,14 +6241,20 @@ function renderMinimap() {
   });
 
   const zoom = getEffectiveCameraZoom();
+  const c0 = isoToWorld(game.camera.x, game.camera.y);
+  const c1 = isoToWorld(game.camera.x + canvas.width / zoom, game.camera.y);
+  const c2 = isoToWorld(game.camera.x + canvas.width / zoom, game.camera.y + canvas.height / zoom);
+  const c3 = isoToWorld(game.camera.x, game.camera.y + canvas.height / zoom);
+
   mCtx.strokeStyle = '#ffffff';
   mCtx.lineWidth = 1.5;
-  mCtx.strokeRect(
-    (game.camera.x / WORLD_W) * mw,
-    (game.camera.y / WORLD_H) * mh,
-    ((canvas.width / zoom) / WORLD_W) * mw,
-    ((canvas.height / zoom) / WORLD_H) * mh
-  );
+  mCtx.beginPath();
+  mCtx.moveTo((c0.x / WORLD_W) * mw, (c0.y / WORLD_H) * mh);
+  mCtx.lineTo((c1.x / WORLD_W) * mw, (c1.y / WORLD_H) * mh);
+  mCtx.lineTo((c2.x / WORLD_W) * mw, (c2.y / WORLD_H) * mh);
+  mCtx.lineTo((c3.x / WORLD_W) * mw, (c3.y / WORLD_H) * mh);
+  mCtx.closePath();
+  mCtx.stroke();
 }
 
 // =========================================================================
